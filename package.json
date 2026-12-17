@@ -10,6 +10,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@solana/web3.js": "v1.30.2"
+    "@solana/web3.js": "1.99.0"
   }
 }
